@@ -189,12 +189,12 @@ I'm **Muhammad Fahad Khan (MFK)** - a Software Engineer who builds full-stack we
 </td>
 <td align="center" width="50%">
 <a href="https://imranandsonsjewellers.com/" target="_blank">
-<img src="https://image.thum.io/get/width/600/fullpage/wait/12/https://imranandsonsjewellers.com/?v=1" width="100%" alt="Imran & Sons Jewellers"/>
+<img src="./assets/imran-jewellers.png" width="100%" alt="Imran & Sons Jewellers"/>
 </a>
 <br/><b>💎 Imran & Sons Jewellers</b><br/>
 <sub>Official storefront & fine jewelry showcase</sub>
 </td>
-</tr>
+ </tr>
 
 </table>
 

@@ -1,5 +1,5 @@
 {
-  "total": 56,
+  "total": 58,
   "broken": [
     {
       "url": "https://github-profile-trophy.vercel.app/?username=Muhammad-Fahad-Khan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7",
@@ -14,8 +14,12 @@
       "status": 503
     },
     {
+      "url": "https://image.thum.io/get/width/600/fullpage/wait/12/https://imranandsonsjewellers.com/?v=1",
+      "status": 0
+    },
+    {
       "url": "https://www.linkedin.com/in/muhammad-fahad-khan-mfk",
-      "status": 429
+      "status": 999
     }
   ]
 }

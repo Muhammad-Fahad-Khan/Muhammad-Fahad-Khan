@@ -188,7 +188,11 @@ I'm **Muhammad Fahad Khan (MFK)** - a Software Engineer who builds full-stack we
 <sub>Client-side 60 FPS avatar & logo GIF animator</sub>
 </td>
 <td align="center" width="50%">
-<!-- Add your next project here to keep the 2-column grid balanced -->
+<a href="https://imranandsonsjewellers.com/" target="_blank">
+<img src="https://image.thum.io/get/width/600/fullpage/wait/12/https://imranandsonsjewellers.com/?v=1" width="100%" alt="Imran & Sons Jewellers"/>
+</a>
+<br/><b>💎 Imran & Sons Jewellers</b><br/>
+<sub>Official storefront & fine jewelry showcase</sub>
 </td>
 </tr>
 

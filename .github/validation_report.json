@@ -14,8 +14,12 @@
       "status": 503
     },
     {
+      "url": "https://image.thum.io/get/width/600/fullpage/wait/12/https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/?v=1",
+      "status": 0
+    },
+    {
       "url": "https://www.linkedin.com/in/muhammad-fahad-khan-mfk",
-      "status": 429
+      "status": 999
     }
   ]
 }

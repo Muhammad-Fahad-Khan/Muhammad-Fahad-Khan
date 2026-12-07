@@ -2,14 +2,10 @@ name: Profile Maintenance & Auto Fix
 
 on:
   schedule:
-    - cron: '0 */6 * * *'   # every 6 hours
-    - cron: '15 2 * * *'
-    - cron: '30 5 * * *'
-    - cron: '45 8 * * *'
-    - cron: '0 11 * * *'
-    - cron: '30 14 * * *'
-    - cron: '45 17 * * *'
-    - cron: '15 20 * * *'
+    - cron: '20 4 * * *'
+    - cron: '50 9 * * *'
+    - cron: '10 14 * * *'
+    - cron: '40 18 * * *'
   workflow_dispatch:
   push:
     branches: [ main ]
@@ -39,8 +35,9 @@ jobs:
 
       - name: Configure git
         run: |
-          git config user.name "GitHub Profile Bot"
-          git config user.email "bot@github.com"
+          # Commits only count toward the contribution graph/streak if authored with an email linked to the account
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
 
       - name: Validate README links
         run: python .github/scripts/profile_validator.py || true
@@ -57,6 +54,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "🤖 Auto: profile maintenance and fixes"
+            # Message describes what actually changed
+            msg="Update README"
+            git diff --cached -U0 README.md | grep -q '^+.*<i>' && msg="Update profile quote"
+            git diff --cached --quiet -- .github/validation_report.json || msg="$msg and link report"
+            git commit -m "$msg"
             git push origin main
           fi

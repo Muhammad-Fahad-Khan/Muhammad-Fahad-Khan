@@ -1,22 +1,9 @@
 <!-- Last Automatic Update: 2026-12-16 06:57:28 UTC -->
 <!-- Last Maintenance: 2026-12-16 06:57:28 UTC -->
-<!--
- PASTE THIS INTO THE REPO NAMED EXACTLY: Muhammad-Fahad-Khan
- (that is the empty one — it is the ONLY repo that shows on your profile)
--->
-<!--
- PASTE THIS INTO THE REPO NAMED EXACTLY: Muhammad-Fahad-Khan
- (the empty one — it is the ONLY repo that shows on your profile)
- Replace 92XXXXXXXXXX in the WhatsApp link with your real number.
--->
-<!--
- PASTE THIS INTO THE REPO NAMED EXACTLY: Muhammad-Fahad-Khan
- (the empty one — it is the ONLY repo that shows on your profile)
--->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Muhammad+Fahad+Khan+(MFK);Full-Stack+Developer+%7C+HPC+Clusters+Admin;CTO+%40+Resoviq;PERN+%26+.NET+%7C+Linux+%2B+DevOps+Infrastructure" alt="Muhammad Fahad Khan" />
+<img src="assets/hero.svg" alt="Muhammad Fahad Khan - Full-Stack Developer, HPC Clusters Administrator, CTO at Resoviq" width="100%"/>
 
 <br/>
 
@@ -40,9 +27,9 @@
 
 ## 👋 About Me
 
-I'm **Muhammad Fahad Khan (MFK)** - a Software Engineer who builds full-stack web apps and runs the servers they live on. I work across the **PERN** and **.NET** stacks on the software side, and manage **Linux-based HPC (High-Performance Computing) Clusterss** on the infrastructure side.
+> I'm **Muhammad Fahad Khan (MFK)** - a Software Engineer who builds full-stack web apps and runs the servers they live on. I work across the **PERN** and **.NET** stacks on the software side, and manage **Linux-based HPC (High-Performance Computing) Clusters** on the infrastructure side.
 
-- 🛰️ **HPC Clusterss Administrator** @ GreenAi - NASTP, Rawalpindi.
+- 🛰️ **HPC Clusters Administrator** @ GreenAi - NASTP, Rawalpindi.
 - 🚀 **Chief Technology Officer (CTO) & Co-Founder** @ [Resoviq](https://resoviq.com) - Software & Business Services Agency.
 - 🧠 Interested in **AI/ML workloads, automation and scalable backend systems**.
 - 🎓 BS Software Engineering - NUML, Rawalpindi.
@@ -54,47 +41,47 @@ I'm **Muhammad Fahad Khan (MFK)** - a Software Engineer who builds full-stack we
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 **Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 **Databases & ORM**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 **DevOps & Infrastructure**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![VPS](https://img.shields.io/badge/VPS_%2F_Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![VPS](https://img.shields.io/badge/VPS_%2F_Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
@@ -102,12 +89,12 @@ I'm **Muhammad Fahad Khan (MFK)** - a Software Engineer who builds full-stack we
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Fahad-Khan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Fahad-Khan&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Fahad-Khan&show_icons=true&theme=tokyonight&border_color=ffffff33&border_radius=20&count_private=true&include_all_commits=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Fahad-Khan&layout=compact&theme=tokyonight&border_color=ffffff33&border_radius=20&langs_count=8" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Muhammad-Fahad-Khan&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Muhammad-Fahad-Khan&theme=tokyonight&border_color=ffffff33&border_radius=20" />
 
 <br/>
 
@@ -211,7 +198,7 @@ I'm **Muhammad Fahad Khan (MFK)** - a Software Engineer who builds full-stack we
 
 ### 💬 Let's build something reliable together.
 
-<a href="https://the-mfk.tech"><img src="https://img.shields.io/badge/Visit_my_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://the-mfk.tech"><img src="https://img.shields.io/badge/Visit_my_Portfolio-6C63FF?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 
 <br/><br/>
 

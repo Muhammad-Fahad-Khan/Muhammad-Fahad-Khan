@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b1a"/><stop offset="1" stop-color="#14122b"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b6b2ff"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <clipPath id="clip"><rect width="1000" height="300" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+    <g filter="url(#blur)">
+      <circle cx="170" cy="90" r="110" fill="#6C63FF">
+        <animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="830" cy="230" r="120" fill="#10B981" opacity=".8">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-70 -30;0 0" dur="11s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="620" cy="40" r="80" fill="#22d3ee" opacity=".6">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-40 40;0 0" dur="13s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <rect x="40" y="40" width="920" height="220" rx="26" fill="#fff" fill-opacity=".07" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="41" y="41" width="918" height="70" rx="25" fill="#fff" fill-opacity=".04"/>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+    <text x="500" y="128" font-size="46" font-weight="700" fill="url(#name)" letter-spacing="1">Muhammad Fahad Khan</text>
+    <text x="500" y="168" font-size="20" fill="#d6d4ff">Full-Stack Developer · HPC Clusters Administrator</text>
+    <g font-size="14" fill="#fff" fill-opacity=".9">
+      <rect x="236" y="196" width="150" height="34" rx="17" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/>
+      <text x="311" y="218">CTO @ Resoviq</text>
+      <rect x="400" y="196" width="200" height="34" rx="17" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/>
+      <text x="500" y="218">PERN &amp; .NET Stacks</text>
+      <rect x="614" y="196" width="150" height="34" rx="17" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/>
+      <text x="689" y="218">Linux · DevOps</text>
+    </g>
+  </g>
+</svg>

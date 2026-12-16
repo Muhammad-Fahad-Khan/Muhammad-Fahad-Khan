@@ -117,7 +117,7 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
  <tr>
 <td align="center" width="50%">
 <a href="https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/" target="_blank">
-<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/?v=1" width="100%" alt="Logo & Profile GIF Studio"/>
+<img src="https://s0.wp.com/mshots/v1/https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor//?w=600&h=380" width="100%" alt="Logo & Profile GIF Studio"/>
 </a>
 <br/><b>🎞️ Logo & Profile GIF Studio</b><br/>
 <sub>Client-side 60 FPS avatar & logo GIF animator</sub>
@@ -142,13 +142,11 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
 
 <div align="center">
 
-<img src="assets/cta.svg?v=2" width="100%" alt="Let's build something reliable together."/>
-
-<br/><br/>
+<img src="assets/cta.svg?v=3" width="100%" alt="Let's build something reliable together."/>
 
 <a href="https://the-mfk.tech"><img src="https://img.shields.io/badge/Visit_my_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
-<br/><br/>
+<br/>
 
 <i>"Efficient, reliable software -- from the code to the Clusters."</i>
 

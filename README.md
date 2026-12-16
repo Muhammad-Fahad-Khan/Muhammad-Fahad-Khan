@@ -32,13 +32,25 @@
 
 <p align="center">I'm <b>Muhammad Fahad Khan (MFK)</b> - an <b>HPC Engineer</b> who designs, runs and tunes <b>Linux-based High-Performance Computing clusters</b>.<br/>
 Beyond the cluster, I build and ship full-stack products on the <b>PERN</b> and <b>.NET</b> stacks.<br/>
-Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</p>
+Currently expanding into <b>AI agents and automation</b>, with a focus on scalable, reliable systems.</p>
+
+<img src="assets/divider.svg?v=2" width="100%" alt=""/>
+
+<h2 align="center">💼 Experience &amp; Education</h2>
+
+<img src="assets/experience.svg?v=4" width="100%" alt="Work experience and education timeline"/>
 
 <img src="assets/divider.svg?v=2" width="100%" alt=""/>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-<img src="assets/skills.svg?v=2" width="100%" alt="Tech stack: languages, frontend, backend, databases, DevOps and tools"/>
+<img src="assets/skills.svg?v=4" width="100%" alt="Tech stack: languages, frontend, backend, databases, systems and DevOps, AI and automation, development practices, tools"/>
+
+<img src="assets/divider.svg?v=2" width="100%" alt=""/>
+
+<h2 align="center">🎓 Certifications</h2>
+
+<img src="assets/certs.svg?v=4" width="100%" alt="Certifications: Claude Code 101 and Claude 101, Generative AI Application Developer, Google AI Essentials, MS Office Management"/>
 
 <img src="assets/divider.svg?v=2" width="100%" alt=""/>
 
@@ -60,9 +72,10 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
 <h2 align="center">🏆 Featured Projects</h2>
 
 <table>
-<tr><td width="50%"><img src="assets/project-1.svg?v=2" width="100%" alt="project 1"/></td><td width="50%"><img src="assets/project-2.svg?v=2" width="100%" alt="project 2"/></td></tr>
-<tr><td width="50%"><img src="assets/project-3.svg?v=2" width="100%" alt="project 3"/></td><td width="50%"><img src="assets/project-4.svg?v=2" width="100%" alt="project 4"/></td></tr>
-<tr><td width="50%"><img src="assets/project-5.svg?v=2" width="100%" alt="project 5"/></td><td width="50%"><img src="assets/project-6.svg?v=2" width="100%" alt="project 6"/></td></tr>
+<tr><td width="50%"><img src="assets/project-1.svg?v=4" width="100%" alt="project 1"/></td><td width="50%"><img src="assets/project-2.svg?v=4" width="100%" alt="project 2"/></td></tr>
+<tr><td width="50%"><img src="assets/project-3.svg?v=4" width="100%" alt="project 3"/></td><td width="50%"><img src="assets/project-4.svg?v=4" width="100%" alt="project 4"/></td></tr>
+<tr><td width="50%"><img src="assets/project-5.svg?v=4" width="100%" alt="project 5"/></td><td width="50%"><img src="assets/project-6.svg?v=4" width="100%" alt="project 6"/></td></tr>
+<tr><td colspan="2" align="center" width="50%"><img src="assets/project-7.svg?v=4" width="100%" alt="project 7"/></td></tr>
 </table>
 
 <img src="assets/divider.svg?v=2" width="100%" alt=""/>
@@ -74,66 +87,47 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
 <table>
 <tr>
 <td align="center" colspan="2">
-<a href="https://the-mfk.tech/" target="_blank">
-<img src="https://image.thum.io/get/width/1200/crop/675/wait/12/https://the-mfk.tech/?v=2" width="100%" alt="MFK Portfolio"/>
-</a>
+<a href="https://the-mfk.tech/" target="_blank"><img src="assets/live-1.png?v=4" width="100%" alt="the-mfk.tech — Personal Portfolio"/></a>
 <br/><b>🌐 the-mfk.tech — Personal Portfolio</b><br/>
 <sub>My work, projects & experience in one place.</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://www.resoviq.com/" target="_blank">
-<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://www.resoviq.com/?v=2" width="100%" alt="Resoviq"/>
-</a>
+<a href="https://www.resoviq.com/" target="_blank"><img src="assets/live-2.png?v=4" width="100%" alt="Resoviq"/></a>
 <br/><b>🧠 Resoviq</b><br/>
-<sub>Software company - Resolve with IQ.</sub>
+<sub>Software & AI agency - Resolve with IQ.</sub>
 </td>
 <td align="center" width="50%">
-<a href="https://gym.getresoviq.com/" target="_blank">
-<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://gym.getresoviq.com/?v=2" width="100%" alt="Gym Management System"/>
-</a>
-<br/><b>🏋️ Gym Management System</b><br/>
-<sub>Members, billing & attendance platform</sub>
+<a href="https://gym.getresoviq.com/" target="_blank"><img src="assets/live-3.png?v=4" width="100%" alt="BRS Gym Management System"/></a>
+<br/><b>🏋️ BRS Gym Management System</b><br/>
+<sub>Members, billing, attendance & workout plans.</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://btia.vercel.app/" target="_blank">
-<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://btia.vercel.app/?v=2" width="100%" alt="BTIA"/>
-</a>
+<a href="https://btia.vercel.app/" target="_blank"><img src="assets/live-4.png?v=4" width="100%" alt="BTIA"/></a>
 <br/><b>🎓 BTIA</b><br/>
 <sub>Bahria Town International Academy</sub>
 </td>
 <td align="center" width="50%">
-<a href="https://codemerix.vercel.app/" target="_blank">
-<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://codemerix.vercel.app/?v=2" width="100%" alt="Codemerix"/>
-</a>
+<a href="https://codemerix.vercel.app/" target="_blank"><img src="assets/live-5.png?v=4" width="100%" alt="Codemerix"/></a>
 <br/><b>💼 Codemerix</b><br/>
-<sub>Portfolio / showcase site</sub>
+<sub>Software development agency site</sub>
 </td>
 </tr>
-
- <tr>
+<tr>
 <td align="center" width="50%">
-<a href="https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/" target="_blank">
-<img src="https://s0.wp.com/mshots/v1/https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/?w=600&h=380" width="100%" alt="Logo & Profile GIF Studio"/>
-</a>
+<a href="https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/" target="_blank"><img src="assets/live-6.png?v=4" width="100%" alt="Logo & Profile GIF Studio"/></a>
 <br/><b>🎞️ Logo & Profile GIF Studio</b><br/>
 <sub>Client-side 60 FPS avatar & logo GIF animator</sub>
 </td>
-
-
 <td align="center" width="50%">
-<a href="https://imranandsonsjewellers.com/" target="_blank">
-<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://imranandsonsjewellers.com/?v=2" width="100%" alt="Imran & Sons Jewellers"/>
-</a>
+<a href="https://imranandsonsjewellers.com/" target="_blank"><img src="assets/live-7.png?v=4" width="100%" alt="Imran & Sons Jewellers"/></a>
 <br/><b>💎 Imran & Sons Jewellers</b><br/>
 <sub>Official storefront & fine jewelry showcase</sub>
 </td>
-
 </tr>
-
 </table>
 
 </div>

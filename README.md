@@ -75,7 +75,7 @@ Currently expanding into <b>AI agents and automation</b>, with a focus on scalab
 <tr><td width="50%"><img src="assets/project-1.svg?v=4" width="100%" alt="project 1"/></td><td width="50%"><img src="assets/project-2.svg?v=4" width="100%" alt="project 2"/></td></tr>
 <tr><td width="50%"><img src="assets/project-3.svg?v=4" width="100%" alt="project 3"/></td><td width="50%"><img src="assets/project-4.svg?v=4" width="100%" alt="project 4"/></td></tr>
 <tr><td width="50%"><img src="assets/project-5.svg?v=4" width="100%" alt="project 5"/></td><td width="50%"><img src="assets/project-6.svg?v=4" width="100%" alt="project 6"/></td></tr>
-<tr><td colspan="2" align="center" width="50%"><img src="assets/project-7.svg?v=4" width="100%" alt="project 7"/></td></tr>
+<tr><td width="50%"><img src="assets/project-7.svg?v=4" width="100%" alt="project 7"/></td><td width="50%"><a href="https://github.com/Muhammad-Fahad-Khan?tab=repositories"><img src="assets/project-8.svg?v=4" width="100%" alt="More on GitHub"/></a></td></tr>
 </table>
 
 <img src="assets/divider.svg?v=2" width="100%" alt=""/>

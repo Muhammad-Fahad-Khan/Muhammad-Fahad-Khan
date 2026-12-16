@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" alt="Muhammad Fahad Khan - HPC Engineer, CTO at Resoviq" width="100%"/>
+<img src="assets/hero.svg?v=2" alt="Muhammad Fahad Khan - HPC Engineer, CTO at Resoviq" width="100%"/>
 
 <br/>
 
@@ -24,52 +24,48 @@
 </div>
 
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg?v=2" width="100%" alt=""/>
 
 <h2 align="center">👋 About Me</h2>
 
-<img src="assets/roles.svg" width="100%" alt="HPC Engineer at GreenAi, CTO at Resoviq, BS Software Engineering at NUML"/>
+<img src="assets/roles.svg?v=2" width="100%" alt="HPC Engineer at GreenAi, CTO at Resoviq, BS Software Engineering at NUML"/>
 
 <p align="center">I'm <b>Muhammad Fahad Khan (MFK)</b> - an <b>HPC Engineer</b> who designs, runs and tunes <b>Linux-based High-Performance Computing clusters</b>.<br/>
-Beyond the cluster, I build and ship full-stack products on the <b>PERN</b> and <b>.NET</b> stacks.
+Beyond the cluster, I build and ship full-stack products on the <b>PERN</b> and <b>.NET</b> stacks.<br/>
 Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</p>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg?v=2" width="100%" alt=""/>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-<img src="assets/skills.svg" width="100%" alt="Tech stack: languages, frontend, backend, databases, DevOps and tools"/>
+<img src="assets/skills.svg?v=2" width="100%" alt="Tech stack: languages, frontend, backend, databases, DevOps and tools"/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg?v=2" width="100%" alt=""/>
 
 <h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Fahad-Khan&show_icons=true&count_private=true&include_all_commits=true&bg_color=0d0d1f&title_color=8b85ff&text_color=e5e7ff&icon_color=10B981&border_color=ffffff33&border_radius=20" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Fahad-Khan&show_icons=true&count_private=true&bg_color=0d0d1f&title_color=8b85ff&text_color=e5e7ff&icon_color=10B981&border_color=ffffff33&border_radius=20" />
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Fahad-Khan&layout=compact&langs_count=8&bg_color=0d0d1f&title_color=8b85ff&text_color=e5e7ff&border_color=ffffff33&border_radius=20" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=Muhammad-Fahad-Khan&background=0d0d1f&ring=6C63FF&fire=10B981&currStreakNum=e5e7ff&sideNums=e5e7ff&currStreakLabel=8b85ff&sideLabels=8b85ff&dates=a0a3c4&stroke=ffffff33&border_radius=20" />
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Muhammad-Fahad-Khan&theme=tokyonight&no-frame=true&margin-w=6&column=7" />
-
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg?v=2" width="100%" alt=""/>
 
 <h2 align="center">🏆 Featured Projects</h2>
 
 <table>
-<tr><td width="50%"><img src="assets/project-1.svg" width="100%" alt="project 1"/></td><td width="50%"><img src="assets/project-2.svg" width="100%" alt="project 2"/></td></tr>
-<tr><td width="50%"><img src="assets/project-3.svg" width="100%" alt="project 3"/></td><td width="50%"><img src="assets/project-4.svg" width="100%" alt="project 4"/></td></tr>
-<tr><td width="50%"><img src="assets/project-5.svg" width="100%" alt="project 5"/></td><td width="50%"><img src="assets/project-6.svg" width="100%" alt="project 6"/></td></tr>
+<tr><td width="50%"><img src="assets/project-1.svg?v=2" width="100%" alt="project 1"/></td><td width="50%"><img src="assets/project-2.svg?v=2" width="100%" alt="project 2"/></td></tr>
+<tr><td width="50%"><img src="assets/project-3.svg?v=2" width="100%" alt="project 3"/></td><td width="50%"><img src="assets/project-4.svg?v=2" width="100%" alt="project 4"/></td></tr>
+<tr><td width="50%"><img src="assets/project-5.svg?v=2" width="100%" alt="project 5"/></td><td width="50%"><img src="assets/project-6.svg?v=2" width="100%" alt="project 6"/></td></tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg?v=2" width="100%" alt=""/>
 
 <h2 align="center">🚀 Live Projects</h2>
 
@@ -79,7 +75,7 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
 <tr>
 <td align="center" colspan="2">
 <a href="https://the-mfk.tech/" target="_blank">
-<img src="https://image.thum.io/get/width/1200/fullpage/wait/12/https://the-mfk.tech/?v=2" width="100%" alt="MFK Portfolio"/>
+<img src="https://image.thum.io/get/width/1200/crop/675/wait/12/https://the-mfk.tech/?v=2" width="100%" alt="MFK Portfolio"/>
 </a>
 <br/><b>🌐 the-mfk.tech — Personal Portfolio</b><br/>
 <sub>My work, projects & experience in one place.</sub>
@@ -88,14 +84,14 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
 <tr>
 <td align="center" width="50%">
 <a href="https://www.resoviq.com/" target="_blank">
-<img src="https://image.thum.io/get/width/600/fullpage/wait/12/https://www.resoviq.com/?v=2" width="100%" alt="Resoviq"/>
+<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://www.resoviq.com/?v=2" width="100%" alt="Resoviq"/>
 </a>
 <br/><b>🧠 Resoviq</b><br/>
 <sub>Software company - Resolve with IQ.</sub>
 </td>
 <td align="center" width="50%">
 <a href="https://gym.getresoviq.com/" target="_blank">
-<img src="https://image.thum.io/get/width/600/fullpage/wait/12/https://gym.getresoviq.com/?v=2" width="100%" alt="Gym Management System"/>
+<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://gym.getresoviq.com/?v=2" width="100%" alt="Gym Management System"/>
 </a>
 <br/><b>🏋️ Gym Management System</b><br/>
 <sub>Members, billing & attendance platform</sub>
@@ -104,14 +100,14 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
 <tr>
 <td align="center" width="50%">
 <a href="https://btia.vercel.app/" target="_blank">
-<img src="https://image.thum.io/get/width/600/fullpage/wait/12/https://btia.vercel.app/?v=2" width="100%" alt="BTIA"/>
+<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://btia.vercel.app/?v=2" width="100%" alt="BTIA"/>
 </a>
 <br/><b>🎓 BTIA</b><br/>
 <sub>Bahria Town International Academy</sub>
 </td>
 <td align="center" width="50%">
 <a href="https://codemerix.vercel.app/" target="_blank">
-<img src="https://image.thum.io/get/width/600/fullpage/wait/12/https://codemerix.vercel.app/?v=2" width="100%" alt="Codemerix"/>
+<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://codemerix.vercel.app/?v=2" width="100%" alt="Codemerix"/>
 </a>
 <br/><b>💼 Codemerix</b><br/>
 <sub>Portfolio / showcase site</sub>
@@ -121,7 +117,7 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
  <tr>
 <td align="center" width="50%">
 <a href="https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/" target="_blank">
-<img src="https://image.thum.io/get/width/600/fullpage/wait/12/https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/?v=1" width="100%" alt="Logo & Profile GIF Studio"/>
+<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/?v=1" width="100%" alt="Logo & Profile GIF Studio"/>
 </a>
 <br/><b>🎞️ Logo & Profile GIF Studio</b><br/>
 <sub>Client-side 60 FPS avatar & logo GIF animator</sub>
@@ -130,7 +126,7 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
 
 <td align="center" width="50%">
 <a href="https://imranandsonsjewellers.com/" target="_blank">
-<img src="https://image.thum.io/get/width/600/wait/12/https://imranandsonsjewellers.com/?v=2" width="100%" alt="Imran & Sons Jewellers"/>
+<img src="https://image.thum.io/get/width/600/crop/380/wait/12/https://imranandsonsjewellers.com/?v=2" width="100%" alt="Imran & Sons Jewellers"/>
 </a>
 <br/><b>💎 Imran & Sons Jewellers</b><br/>
 <sub>Official storefront & fine jewelry showcase</sub>
@@ -142,11 +138,11 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg?v=2" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="assets/cta.svg" width="100%" alt="Let's build something reliable together."/>
+<img src="assets/cta.svg?v=2" width="100%" alt="Let's build something reliable together."/>
 
 <br/><br/>
 

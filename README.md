@@ -117,7 +117,7 @@ Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</
  <tr>
 <td align="center" width="50%">
 <a href="https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/" target="_blank">
-<img src="https://s0.wp.com/mshots/v1/https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor//?w=600&h=380" width="100%" alt="Logo & Profile GIF Studio"/>
+<img src="https://s0.wp.com/mshots/v1/https://muhammad-fahad-khan.github.io/Animator-Profile-Image-Convertor/?w=600&h=380" width="100%" alt="Logo & Profile GIF Studio"/>
 </a>
 <br/><b>🎞️ Logo & Profile GIF Studio</b><br/>
 <sub>Client-side 60 FPS avatar & logo GIF animator</sub>

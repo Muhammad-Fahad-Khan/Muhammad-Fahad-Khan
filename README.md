@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" alt="Muhammad Fahad Khan - Full-Stack Developer, HPC Clusters Administrator, CTO at Resoviq" width="100%"/>
+<img src="assets/hero.svg" alt="Muhammad Fahad Khan - HPC Engineer, CTO at Resoviq" width="100%"/>
 
 <br/>
 
@@ -28,10 +28,10 @@
 
 <h2 align="center">👋 About Me</h2>
 
-<img src="assets/roles.svg" width="100%" alt="HPC Clusters Admin at GreenAi, CTO at Resoviq, BS Software Engineering at NUML"/>
+<img src="assets/roles.svg" width="100%" alt="HPC Engineer at GreenAi, CTO at Resoviq, BS Software Engineering at NUML"/>
 
-<p align="center">I'm <b>Muhammad Fahad Khan (MFK)</b> - a Software Engineer who builds full-stack web apps and runs the servers they live on.<br/>
-I work across the <b>PERN</b> and <b>.NET</b> stacks on the software side, and manage <b>Linux-based HPC (High-Performance Computing) Clusters</b> on the infrastructure side.<br/>
+<p align="center">I'm <b>Muhammad Fahad Khan (MFK)</b> - an <b>HPC Engineer</b> who designs, runs and tunes <b>Linux-based High-Performance Computing clusters</b>.<br/>
+Beyond the cluster, I build and ship full-stack products on the <b>PERN</b> and <b>.NET</b> stacks.
 Interested in <b>AI/ML workloads, automation and scalable backend systems</b>.</p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>

@@ -28,15 +28,15 @@ def fix_common_issues(content):
 
     # Make sure the main sections still exist
     required = [
-        "## 👋 About Me",
-        "## 🛠️ Tech Stack",
-        "## 📊 GitHub Stats",
-        "## 🏆 Featured Projects",
-        "## 🚀 Live Projects",
+        "👋 About Me",
+        "🛠️ Tech Stack",
+        "📊 GitHub Stats",
+        "🏆 Featured Projects",
+        "🚀 Live Projects",
     ]
     for section in required:
         if section not in content:
-            content += f"\n\n{section}\n"
+            content += f"\n\n## {section}\n"
     return content
 
 try:

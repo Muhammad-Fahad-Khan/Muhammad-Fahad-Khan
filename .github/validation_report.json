@@ -2,6 +2,14 @@
   "total": 23,
   "broken": [
     {
+      "url": "https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Fahad-Khan&layout=compact&langs_count=8&bg_color=0d0d1f&title_color=8b85ff&text_color=e5e7ff&border_color=ffffff33&border_radius=20",
+      "status": 503
+    },
+    {
+      "url": "https://github-readme-stats.vercel.app/api?username=Muhammad-Fahad-Khan&show_icons=true&count_private=true&bg_color=0d0d1f&title_color=8b85ff&text_color=e5e7ff&icon_color=10B981&border_color=ffffff33&border_radius=20",
+      "status": 503
+    },
+    {
       "url": "https://www.linkedin.com/in/muhammad-fahad-khan-mfk",
       "status": 999
     }
